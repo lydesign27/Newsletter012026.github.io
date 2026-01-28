@@ -1,0 +1,315 @@
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF;
+}
+
+.logo {
+    display: block;
+    margin: 20px auto;
+}
+
+/* HEADER */
+table {
+    background-color: white;
+    border-collapse: collapse;
+}
+
+h1 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #1E3A8A;
+    margin: 0;
+    padding: 20px 0 0 0;
+}
+
+.subtitle {
+    font-size: 25px;
+    color: #6B7280;
+    margin: 10px 0 20px 0;
+    text-align: center;
+}
+
+/* Ligne verte séparation */
+.green-line {
+    height: 2px;
+    background-color: #10B981;
+    margin: 0 auto;
+    width: 100px;
+}
+
+.hero {
+    width: 900px;
+    margin: 40px auto;
+}
+
+.header h2 {
+    margin-top: 40px;
+}
+
+.hero h2,
+.titre {
+    text-align: center;
+}
+
+.hero p,
+h3 {
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero p {
+    font-size: 16px;
+    padding-top: 20px;
+}
+
+.hero img {
+    display: block;
+    width: 900px;
+    height: 200px;
+    margin: 20px auto;
+    object-fit: cover;
+    border-radius: 12px;
+
+}
+
+/* TITRES ARTICLES */
+h2,
+h3,
+h4,
+a,
+p,
+ul {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #000000;
+    margin: 20px 0 10px 0;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+/* PARAGRAPHES */
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4B5563;
+    margin: 0 0 15px 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* BOUTONS */
+.btn {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin-top: 20px;
+    width: 300px;
+    background-color: #1E3A8A;
+    border: #1E3A8A;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+}
+
+.btn:hover {
+    background-color: #10B981;
+    /* Vert Sysguard */
+}
+
+.btn-green {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin-top: 20px;
+    background-color: #10B981;
+    border: #10B981;
+    color: white;
+    padding: 12px 40px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+}
+
+.btn-green:hover {
+    background-color: #1E3A8A;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* BADGE */
+.badge {
+    display: block;
+    text-align: center;
+    background-color: #3B82F6;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 30px auto;
+    text-transform: uppercase;
+    width: 200px;
+}
+
+/* IMAGES */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* FOOTER */
+.footer {
+    border-top: 2px solid white;
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #6B7280;
+    background-color: #F9FAFB;
+    font-weight: bold;
+}
+
+a.footer {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+}
+
+a.footer:hover {
+    text-decoration: underline;
+    color: #1E3A8A;
+}
+
+#footer {
+    text-align: center;
+    font-size: larger;
+    font-weight: 600;
+    color: #6B7280;
+}
+
+/* RESPONSIVE (mobile) */
+@media (max-width: 650px) {
+    table {
+        width: 100% !important;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 12px;
+    }
+}
+
+.articles {
+    width: 900px;
+    margin: 40px auto;
+}
+
+.img-thumbnail {
+    border-radius: 15px;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    /* recadre pour remplir le carré */
+    object-position: center;
+    margin-right: 40px;
+    /* centre la zone visible */
+}
+
+.plus {
+    color: #10B981;
+    font-weight: 900;
+}
+
+.plus:hover {
+    color: #1E3A8A;
+}
+
+.article {
+    display: flex;
+    flex-direction: row;
+    margin: 40px auto;
+}
+
+#article {
+    background-color: #F9FAFB;
+}
+
+.social-links a {
+    display: inline-flex;
+    background-color: #1E3A8A;
+    border: #1E3A8A;
+    font-size: 15px;
+    color: white;
+    transition: color 0.3s;
+    padding: 15px;
+    border-radius: 100%;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.social-links a:hover {
+    background-color: #10B981;
+    /* Bleu LinkedIn */
+}
+
+.menu-liste ul {
+    display: flex;
+    list-style: none;
+    margin: 0 auto;
+    justify-content: center;
+
+}
+
+.menu-liste a {
+    text-decoration: none;
+    color: #333;
+    padding: 6px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.menu-liste a:hover {
+    background: #0077b5;
+    color: white;
+}
